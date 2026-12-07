@@ -7,11 +7,6 @@ export function middleware(request) {
   const session        = request.cookies.get('lp_session');
   const isAuthenticated = session?.value === 'granted';
 
-  // Redirect authenticated users away from password page
-  if (pathname === '/' && isAuthenticated) {
-    return NextResponse.redirect(new URL('/home', request.url));
-  }
-
   // Protected site routes: /home, /profile/:id, /submit, /projects
   const isSiteProtected =
     pathname === '/home'             ||
