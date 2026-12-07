@@ -27,7 +27,7 @@ export default function Footer() {
           <h4>Explore</h4>
           <ul>
             <li><Link href="/books">Books</Link></li>
-            <li><Link href="/travel">Travel blog</Link></li>
+            <li><Link href="/travel">Shoes in the Bag (travel blog)</Link></li>
             <li><Link href="/about">About Lovie</Link></li>
           </ul>
         </div>

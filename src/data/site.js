@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Businesses, books and travels, started as a grandmother.',
   // Public Blogger address, e.g. https://yourblog.blogspot.com
   // Set BLOG_URL in the environment, or fill it in here.
-  blogUrl: process.env.BLOG_URL || '',
+  blogUrl: process.env.BLOG_URL || 'https://shoesinthebag.blogspot.com',
 };
 
 export const nameStory = {
@@ -76,12 +76,11 @@ export const books = [
     color: '#1b7a7b',
   },
   {
-    // TODO: title and description from Larisa
-    title: 'My newest book',
-    subtitle: '',
-    note: '',
-    blurb: 'Available now on Amazon.',
-    url: 'https://www.amazon.com/dp/B0HM7FXDZ8',
-    color: '#6b4c9a',
+    title: 'Cooking Without Recipes',
+    subtitle: 'The Principles, Science, and Family Wisdom Behind Every Dish',
+    note: 'A cookbook without measuring cups',
+    blurb: 'Learn the why behind every dish, so you can cook from what you have and what you remember.',
+    url: 'https://link.amazon/B0gaxmJ5r',
+    color: '#c26a1b',
   },
 ];
