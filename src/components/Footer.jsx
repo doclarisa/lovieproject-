@@ -1,30 +1,38 @@
+import Link from 'next/link';
+import { companies, site } from '@/data/site';
+
 export default function Footer() {
   return (
-    <footer style={{ backgroundColor: '#1A1A2E', color: 'white', paddingTop: '3rem', paddingBottom: '3rem' }}>
-      <div style={{ maxWidth: '80rem', margin: '0 auto', padding: '0 2rem' }}>
-        <div style={{ textAlign: 'center' }}>
-          {/* Wordmark */}
-          <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: '1.875rem', fontWeight: 700, margin: '0 0 0.5rem 0' }}>
-            Lovie<span style={{ fontWeight: 400, fontSize: '0.875rem', marginLeft: '4px', color: '#b8aea0' }}>Project</span>
-          </h2>
-
-          {/* Tagline - Bilingual */}
-          <p style={{ fontSize: '0.875rem', color: '#b8aea0', margin: '0 0 1.5rem 0', fontWeight: 400 }}>
-            <span lang="en">Celebrating creative women 55+ from around the world</span>
-            <span lang="ru" style={{ display: 'none' }}>Отмечаем творческих женщин 55+ со всего мира</span>
-          </p>
-
-          {/* Copyright */}
-          <p style={{ fontSize: '0.875rem', color: '#8b8178', margin: '0.5rem 0' }}>
-            &copy; {new Date().getFullYear()} Lovie Project. All rights reserved.
-          </p>
-
-          {/* Built with */}
-          <p style={{ fontSize: '0.75rem', color: '#8b8178', marginTop: '0.75rem' }}>
-            Built with Next.js and Supabase
-          </p>
+    <footer className="footer">
+      <div className="footer-inner">
+        <div>
+          <div className="wordmark wordmark-light">
+            Lovie <span>Project</span>
+          </div>
+          <p className="footer-tag">{site.tagline}</p>
+        </div>
+        <div>
+          <h4>Companies</h4>
+          <ul>
+            {companies.map((c) => (
+              <li key={c.url}>
+                <a href={c.url} target="_blank" rel="noopener noreferrer">
+                  {c.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><Link href="/books">Books</Link></li>
+            <li><Link href="/travel">Shoes in the Bag (travel blog)</Link></li>
+            <li><Link href="/about">About Lovie</Link></li>
+          </ul>
         </div>
       </div>
+      <p className="footer-copy">© {new Date().getFullYear()} Lovie Project</p>
     </footer>
   );
 }

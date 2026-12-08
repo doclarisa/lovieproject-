@@ -9,42 +9,21 @@ const APP_URL =
 export const metadata = {
   metadataBase: new URL(APP_URL),
   title: {
-    default: 'LovieProject — Celebrating Creative Women 55+',
-    template: '%s — LovieProject',
+    default: 'Lovie Project · Businesses, books and travels',
+    template: '%s · Lovie Project',
   },
   description:
-    'A curated gallery and community of remarkable women 55+ — artists, travelers, healers and creators from around the world. · Галерея и сообщество замечательных женщин 55+ со всего мира.',
-  openGraph: {
-    siteName: 'LovieProject',
-    type: 'website',
-    locale: 'en_US',
-    images: [
-      {
-        url: '/images/homepagewomen.jpg',
-        width: 1200,
-        height: 800,
-        alt: 'LovieProject — Women Who Inspire',
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    images: ['/images/homepagewomen.jpg'],
-  },
-  icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
-  },
+    'The Lovie Project: the companies, books and travel stories of a grandmother who started her businesses and began writing later in life.',
+  openGraph: { siteName: 'Lovie Project', type: 'website', locale: 'en_US' },
+  icons: { icon: '/favicon.svg', shortcut: '/favicon.svg' },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body style={{ margin: 0, padding: 0, minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: '#FAF6F0' }}>
+      <body>
         <Navbar />
-        <main style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
-          {children}
-        </main>
+        <main>{children}</main>
         <Footer />
       </body>
     </html>
