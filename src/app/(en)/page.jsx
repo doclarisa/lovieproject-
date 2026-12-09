@@ -2,11 +2,16 @@ import Link from 'next/link';
 import { companies, books, nameStory } from '@/data/site';
 import { getTravelPosts } from '@/lib/blog';
 import { CompanyCard, BookCard, PostCard } from '@/components/Cards';
+import { BlogCard } from '@/components/Blog';
+import { getPosts } from '@/lib/posts';
 
 export const revalidate = 3600;
 
 export default async function HomePage() {
-  const posts = (await getTravelPosts(3)).slice(0, 3);
+  const latest = [...getPosts('travel'), ...getPosts('stories')]
+    .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+    .slice(0, 3);
+  const posts = latest.length ? [] : (await getTravelPosts(3)).slice(0, 3);
 
   return (
     <>
@@ -51,10 +56,17 @@ export default async function HomePage() {
       <section className="section">
         <div className="wrap">
           <div className="section-head">
-            <h2>Travel</h2>
-            <Link href="/travel">The travel blog →</Link>
+            <h2>Travel &amp; stories</h2>
+            <span className="head-links">
+              <Link href="/travel">Travel →</Link>
+              <Link href="/stories">Life Stories →</Link>
+            </span>
           </div>
-          {posts.length > 0 ? (
+          {latest.length > 0 ? (
+            <div className="grid grid-3">
+              {latest.map((p) => <BlogCard key={p.url} post={p} />)}
+            </div>
+          ) : posts.length > 0 ? (
             <div className="grid grid-3">
               {posts.map((p) => <PostCard key={p.url} p={p} />)}
             </div>

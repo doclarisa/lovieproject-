@@ -1,10 +1,7 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { APP_URL } from '@/lib/appUrl';
 import '@/styles/globals.css';
-
-const APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL ||
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000');
 
 export const metadata = {
   metadataBase: new URL(APP_URL),
@@ -22,9 +19,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-        <Navbar />
+        <Navbar lang="en" />
         <main>{children}</main>
-        <Footer />
+        <Footer lang="en" />
       </body>
     </html>
   );
