@@ -197,3 +197,6 @@ img.article-cover { display: block; }
 .article-body .photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 2rem 0; }
 .article-body .photo-grid img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: .75rem; }
 @media (max-width: 640px) { .article-body .photo-grid { gap: .5rem; } }
+.article-body .photo.portrait { max-width: 26rem; margin-left: auto; margin-right: auto; }
+.article-body .photo figcaption { text-align: center; font-family: var(--serif); font-style: italic; color: var(--muted); margin-top: .6rem; font-size: 1.05rem; }
+.post img { object-position: center 25%; }

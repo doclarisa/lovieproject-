@@ -3,7 +3,7 @@ title: One orange
 date: 2026-12-09
 excerpt: When I was a little girl in the Soviet Union, each of us went home from the New Year's show with one orange. Just one. And oh, how we wanted that orange.
 themes: [Holidays, Starting over, SaleRoar]
-coverColor: "#c26a1b"
+cover: /blog-images/one-orange/then.jpg
 cta:
   text: Every Wednesday I read the ads from Jewel, Pete's and Aldi and send one short, free email with the best deals.
   label: Get SaleRoar free
@@ -18,6 +18,8 @@ We had a yolka, a little fir tree with glass ornaments and a red star on top. De
 
 Just one. And oh, how we wanted that orange.
 
+<figure class="photo portrait"><img src="/blog-images/one-orange/then.jpg" alt="Larisa as a little girl with a big white bow, in a black-and-white photo" /><figcaption>Me, then.</figcaption></figure>
+
 You couldn't simply walk into a store and buy oranges back then. So I would carry that bag home in the snow and save the orange for last. I peeled it slowly, so the whole room smelled like it. To me, that smell was the holiday.
 
 The rest of the year was lines. A line for meat. A line for fish. A line for fruit. You stood there not knowing if anything would be left when you reached the front. Then came the 90s, when some weeks the shelves held bread and a few cans and nothing else. Nobody asked, "What should we have for dinner?" We asked, "What does the store have?"
@@ -29,6 +31,8 @@ For years I had the same dream. I walk into a grocery store, and every shelf is 
 Twenty-four years ago, I married my American husband and came with him to Oak Park.
 
 My first December here, I walked into a grocery store and stopped. Oranges. Not one, not a few. Pyramids of them. Bags of them. Little clementines packed in wooden boxes, stacked by the door like they were nothing special.
+
+<figure class="photo portrait"><img src="/blog-images/one-orange/now.jpg" alt="Larisa today in a grocery store, holding a bag of clementines in front of stacked boxes of them" /><figcaption>Me, now.</figcaption></figure>
 
 My dream was right there in front of me, and it smelled exactly like New Year's.
 
