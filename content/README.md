@@ -43,3 +43,18 @@ The story itself, in Markdown.
   ```
 
 - `draft: true` hides a post. `sample: true` posts show on previews only, never on the live site.
+
+## Photos
+
+- `cover:` sets the photo on the cards and at the top of the post.
+- Inside the story, a single photo or a set of photos placed side by side:
+
+  ```html
+  <figure class="photo"><img src="https://..." alt="" /></figure>
+
+  <div class="photo-grid"><img src="https://..." alt="" /><img src="https://..." alt="" /></div>
+  ```
+
+- The travel posts imported from the old blog keep their photos on Google's photo servers
+  (`blogger.googleusercontent.com`). Readers never visit the old blog. One post had photos
+  stored inside its text, and those are now files in `public/blog-images/`.

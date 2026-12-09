@@ -310,7 +310,7 @@ export function BlogPost({ sectionKey, slug }) {
           {post.excerpt && <p className="lead">{post.excerpt}</p>}
         </header>
         <div className="wrap narrow">
-          <Cover post={post} large />
+          {!post.coverInBody && <Cover post={post} large />}
           <div className="prose article-body" dangerouslySetInnerHTML={{ __html: post.html }} />
           {post.tags.length > 0 && (
             <div className="article-tags">

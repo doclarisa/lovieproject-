@@ -190,3 +190,10 @@ img.article-cover { display: block; }
 @media (max-width: 640px) {
   .author-box { flex-direction: column; }
 }
+
+/* Photos inside travel posts */
+.article-body .photo { margin: 2rem 0; }
+.article-body .photo img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+.article-body .photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 2rem 0; }
+.article-body .photo-grid img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: .75rem; }
+@media (max-width: 640px) { .article-body .photo-grid { gap: .5rem; } }

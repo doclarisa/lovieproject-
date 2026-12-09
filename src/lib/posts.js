@@ -111,7 +111,10 @@ export function getPosts(key) {
 export function getPost(key, slug) {
   const post = readSection(key).find((p) => p.slug === slug);
   if (!post) return null;
-  return { ...post, html: marked.parse(post.content) };
+  const html = marked.parse(post.content);
+  // Imported posts often open with their cover photo; don't show it twice.
+  const coverInBody = Boolean(post.cover && html.includes(post.cover));
+  return { ...post, html, coverInBody };
 }
 
 // The linked post in the other language, if it exists.
@@ -162,7 +165,7 @@ export function getContents(key) {
   return [...groups.values()]
     .map((g) => ({
       ...g,
-      posts: [...g.posts].sort((a, b) => (a.city || '').localeCompare(b.city || '') || (b.date || '').localeCompare(a.date || '')),
+      posts: [...g.posts].sort((a, b) => (a.date || '').localeCompare(b.date || '')),
     }))
     .sort((a, b) => a.label.localeCompare(b.label, section.lang));
 }
