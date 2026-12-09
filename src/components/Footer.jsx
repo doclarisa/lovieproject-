@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { companies, site } from '@/data/site';
 
-export default function Footer() {
+export default function Footer({ lang = 'en' }) {
+  const ru = lang === 'ru';
   return (
     <footer className="footer">
       <div className="footer-inner">
@@ -9,10 +10,12 @@ export default function Footer() {
           <div className="wordmark wordmark-light">
             Lovie <span>Project</span>
           </div>
-          <p className="footer-tag">{site.tagline}</p>
+          <p className="footer-tag">
+            {ru ? 'Бизнес, книги и путешествия, начатые в роли бабушки.' : site.tagline}
+          </p>
         </div>
         <div>
-          <h4>Companies</h4>
+          <h4>{ru ? 'Компании' : 'Companies'}</h4>
           <ul>
             {companies.map((c) => (
               <li key={c.url}>
@@ -24,12 +27,22 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <h4>Explore</h4>
-          <ul>
-            <li><Link href="/books">Books</Link></li>
-            <li><Link href="/travel">Shoes in the Bag (travel blog)</Link></li>
-            <li><Link href="/about">About Lovie</Link></li>
-          </ul>
+          <h4>{ru ? 'Разделы' : 'Explore'}</h4>
+          {ru ? (
+            <ul>
+              <li><Link href="/ru/travel">Путешествия</Link></li>
+              <li><Link href="/travel" hrefLang="en">Travel (English)</Link></li>
+              <li><Link href="/" hrefLang="en">Lovie Project (English)</Link></li>
+            </ul>
+          ) : (
+            <ul>
+              <li><Link href="/books">Books</Link></li>
+              <li><Link href="/travel">Travel</Link></li>
+              <li><Link href="/ru/travel" hrefLang="ru">Путешествия (по-русски)</Link></li>
+              <li><Link href="/stories">Life Stories</Link></li>
+              <li><Link href="/about">About Lovie</Link></li>
+            </ul>
+          )}
         </div>
       </div>
       <p className="footer-copy">© {new Date().getFullYear()} Lovie Project</p>
