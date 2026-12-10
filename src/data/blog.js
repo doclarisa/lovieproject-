@@ -73,10 +73,10 @@ export const defaultCta = {
 };
 
 export const newsletter = {
-  // Paste the signup page of your newsletter (for example a beehiiv or Substack subscribe link),
-  // or set NEXT_PUBLIC_NEWSLETTER_URL in Vercel.
-  url: process.env.NEXT_PUBLIC_NEWSLETTER_URL || '',
-  title: 'Get new stories by email',
-  text: 'One short letter when a new story is out. No spam, unsubscribe any time.',
-  button: 'Subscribe',
+  // The signup box under every Life Story points to the SaleRoar newsletter.
+  // Set NEXT_PUBLIC_NEWSLETTER_URL in Vercel to send it somewhere else.
+  url: process.env.NEXT_PUBLIC_NEWSLETTER_URL || 'https://saleroar.com/',
+  title: 'Join 267 neighbors on SaleRoar',
+  text: "My free Wednesday email with Oak Park's best grocery deals from Jewel, Pete's and Aldi. One short email, no spam, unsubscribe any time.",
+  button: 'Subscribe free',
 };
