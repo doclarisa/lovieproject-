@@ -34,22 +34,3 @@ export function BookCard({ b }) {
     </article>
   );
 }
-
-export function PostCard({ p }) {
-  const date = p.date
-    ? new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
-    : '';
-  return (
-    <a className="card post" href={p.url} target="_blank" rel="noopener noreferrer">
-      {p.image && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={p.image} alt="" loading="lazy" />
-      )}
-      <div className="post-body">
-        {date && <span className="eyebrow">{date}</span>}
-        <h3>{p.title}</h3>
-        <p>{p.excerpt}</p>
-      </div>
-    </a>
-  );
-}

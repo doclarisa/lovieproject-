@@ -1,17 +1,13 @@
 import Link from 'next/link';
 import { companies, books, nameStory } from '@/data/site';
-import { getTravelPosts } from '@/lib/blog';
-import { CompanyCard, BookCard, PostCard } from '@/components/Cards';
+import { CompanyCard, BookCard } from '@/components/Cards';
 import { BlogCard } from '@/components/Blog';
 import { getPosts } from '@/lib/posts';
 
-export const revalidate = 3600;
-
-export default async function HomePage() {
+export default function HomePage() {
   const latest = [...getPosts('travel'), ...getPosts('stories')]
     .sort((a, b) => (b.date || '').localeCompare(a.date || ''))
     .slice(0, 3);
-  const posts = latest.length ? [] : (await getTravelPosts(3)).slice(0, 3);
 
   return (
     <>
@@ -65,10 +61,6 @@ export default async function HomePage() {
           {latest.length > 0 ? (
             <div className="grid grid-3">
               {latest.map((p) => <BlogCard key={p.url} post={p} />)}
-            </div>
-          ) : posts.length > 0 ? (
-            <div className="grid grid-3">
-              {posts.map((p) => <PostCard key={p.url} p={p} />)}
             </div>
           ) : (
             <p className="lead muted">Stories from the road, coming to this page soon.</p>

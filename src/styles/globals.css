@@ -190,3 +190,29 @@ img.article-cover { display: block; }
 @media (max-width: 640px) {
   .author-box { flex-direction: column; }
 }
+
+/* Photos inside travel posts */
+.article-body .photo { margin: 2rem 0; }
+.article-body .photo img { display: block; width: 100%; height: auto; border-radius: 1rem; }
+.article-body .photo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; margin: 2rem 0; }
+.article-body .photo-grid img { width: 100%; height: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: .75rem; }
+@media (max-width: 640px) { .article-body .photo-grid { gap: .5rem; } }
+.article-body .photo.portrait { max-width: 26rem; margin-left: auto; margin-right: auto; }
+.article-body .photo figcaption { text-align: center; font-family: var(--serif); font-style: italic; color: var(--muted); margin-top: .6rem; font-size: 1.05rem; }
+.post img { object-position: center 25%; }
+
+/* Phones: keep the posts near the top of the screen */
+@media (max-width: 640px) {
+  .nav-inner { padding: .75rem 1.25rem; row-gap: .4rem; }
+  .wordmark { font-size: 1.35rem; }
+  .nav-links { gap: .9rem; row-gap: .3rem; }
+  .nav-links a { font-size: .95rem; }
+  .page-head { padding: 2rem 0 .5rem; }
+  .page-head h1 { font-size: 2.1rem; }
+  .page-head .lead { font-size: 1.05rem; margin-top: .75rem; }
+  .tag-nav { margin: 1.25rem -1.5rem 0; padding: 0 1.5rem; overflow-x: auto; scrollbar-width: none; }
+  .tag-nav .tag-list { flex-wrap: nowrap; }
+  .tag-nav .tag { white-space: nowrap; }
+  .section { padding: 2rem 0; }
+  .article-head { padding-top: 2rem; }
+}

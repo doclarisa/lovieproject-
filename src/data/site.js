@@ -4,9 +4,6 @@ export const site = {
   name: 'Lovie Project',
   owner: 'Larisa',
   tagline: 'Businesses, books and travels, started as a grandmother.',
-  // Public Blogger address, e.g. https://yourblog.blogspot.com
-  // Set BLOG_URL in the environment, or fill it in here.
-  blogUrl: process.env.BLOG_URL || 'https://shoesinthebag.blogspot.com',
 };
 
 export const nameStory = {
