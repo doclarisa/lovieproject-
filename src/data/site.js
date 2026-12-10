@@ -29,7 +29,7 @@ export const companies = [
     kind: 'Weekly newsletter',
     pitch:
       "Oak Park's best grocery deals in one short, free email every Wednesday. We read the weekly ads so neighbors don't have to.",
-    stat: '200 subscribers',
+    stat: '267 subscribers',
     accent: '#c26a1b',
   },
   {
